@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<resources>
+    <style name="BottomNavText">
+        <item name="android:textSize">12sp</item>
+    </style>
+
+
+    <style name="CalendarWeek">
+        <item name="android:textColor">#B0B0B0</item>
+    </style>
+
+    <style name="CalendarDate">
+        <item name="android:textColor">#FFFFFF</item>
+    </style>
+</resources>

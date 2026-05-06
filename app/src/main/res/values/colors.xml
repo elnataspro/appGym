@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <!--  COLORES PRINCIPALES -->
+    <color name="primary">#6C63FF</color>
+    <color name="primary_dark">#4A148C</color>
+    <color name="secondary">#FF9800</color>
+
+    <!--  FONDOS -->
+    <color name="background_light">#F5F5F5</color>
+    <color name="background_dark">#121212</color>
+
+    <!--  TEXTOS -->
+    <color name="text_primary">#FFFFFF</color>
+    <color name="text_secondary">#B0B0B0</color>
+    <color name="text_dark">#212121</color>
+
+    <!--  BÁSICOS -->
+    <color name="white">#FFFFFF</color>
+
+</resources>
